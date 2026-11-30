@@ -6,6 +6,7 @@
 | CS3551 Distributed Computing | [PDF](CS3551-Distributed-Computing/CS3551_Exam_Pattern_Analysis.pdf) | [CS3551-Distributed-Computing/](CS3551-Distributed-Computing/) |
 | OIE352 Resource Management Techniques | [PDF](OIE352-Resource-Management-Techniques/OIE352_Exam_Pattern_Analysis.pdf) | [OIE352-Resource-Management-Techniques/](OIE352-Resource-Management-Techniques/) |
 | CCS334 Big Data Analytics | not yet (handwritten answers only) | [CCS334-Big-Data-Analytics/](CCS334-Big-Data-Analytics/) |
+| Electronic Circuits (feedback, power amplifiers, oscillators) | not yet (handwritten answers only) | [Electronic-Circuits-Handwritten-Answers/](Electronic-Circuits-Handwritten-Answers/) |
 
 ---
 
